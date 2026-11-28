@@ -1,0 +1,326 @@
+{
+ "IFF MA 01": {
+  "duree": 4.5,
+  "public": "Techniciens de maintenance des organes de roulement",
+  "prerequis": [
+   {
+    "type": "diplome",
+    "niveau": 2,
+    "filieres": [],
+    "libelle": "Diplôme de technologie mécanique ou équivalent"
+   },
+   {
+    "type": "experience",
+    "mois": 6,
+    "libelle": "6 mois d’expérience minimum dans le domaine de la maintenance du matériel"
+   },
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   }
+  ]
+ },
+ "IFF MA 03": {
+  "duree": 4.5,
+  "public": "Techniciens de maintenance des organes de roulement",
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 6,
+    "libelle": "6 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ]
+ },
+ "IFF MA 06": {
+  "duree": 4.5,
+  "public": "Techniciens de maintenance des organes de roulement",
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 6,
+    "libelle": "6 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ]
+ },
+ "IFF MA 07": {
+  "duree": 4.5,
+  "public": "Techniciens de maintenance des organes de roulement",
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 6,
+    "libelle": "6 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ]
+ },
+ "IFF MA 08": {
+  "duree": 4.5,
+  "public": "Opérateurs de maintenance des organes de roulement",
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ]
+ },
+ "IFF MA 10": {
+  "duree": 3.5,
+  "public": "Opérateurs ou techniciens mécaniques",
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 24,
+    "libelle": "24 mois d’expérience minimum dans l’activité"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ]
+ },
+ "IFF MA 14": {
+  "duree": 15,
+  "public": "Opérateurs, responsables examens non destructifs",
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ]
+ },
+ "IFF MA 15": {
+  "duree": 4.5,
+  "public": "Opérateurs, responsables examens non destructifs",
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ]
+ },
+ "IFF MA 16": {
+  "duree": 4.5,
+  "public": "Opérateurs, responsables examens non destructifs",
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ]
+ },
+ "IFF MA 17": {
+  "duree": 4.5,
+  "public": "Responsables examens non destructifs",
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 12,
+    "libelle": "12 mois d’expérience minimum comme opérateur ressuage"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 16",
+    "libelle": "Avoir suivi la formation IFF MA 16"
+   }
+  ]
+ },
+ "IFF MA 18": {
+  "duree": 15,
+  "public": "Responsables examens non destructifs",
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum en contrôle par ultrasons"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 14",
+    "libelle": "Avoir suivi la formation IFF MA 14"
+   }
+  ]
+ },
+ "IFF MA 19": {
+  "duree": 9,
+  "public": "Responsables examens non destructifs",
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 12,
+    "libelle": "12 mois d’expérience minimum comme opérateur magnétoscopie"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 15",
+    "libelle": "Avoir suivi la formation IFF MA 15"
+   }
+  ]
+ },
+ "IFF MA 21": {
+  "duree": 4.5,
+  "public": "Techniciens de maintenance frein",
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum dans le domaine de la maintenance du matériel"
+   }
+  ]
+ },
+ "IFF MA 22": {
+  "duree": 4.5,
+  "public": "Techniciens de maintenance frein",
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum dans le domaine de la maintenance du matériel"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 21",
+    "libelle": "Avoir suivi la formation IFF MA 21"
+   }
+  ]
+ },
+ "IFF MA 23": {
+  "duree": 9,
+  "public": "Techniciens de maintenance frein",
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "IFF MA 21",
+    "libelle": "Avoir suivi la formation IFF MA 21"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 22",
+    "libelle": "Avoir suivi la formation IFF MA 22"
+   }
+  ]
+ },
+ "IFF MA 24": {
+  "duree": 4.5,
+  "public": "Chargés de maintenance du freinage des locomotives diesel",
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "IFF MA 21",
+    "libelle": "Avoir suivi la formation IFF MA 21"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 22",
+    "libelle": "Avoir suivi la formation IFF MA 22"
+   }
+  ]
+ },
+ "IFF MA 25": {
+  "duree": 4.5,
+  "public": "Chargés de maintenance du freinage des locomotives électriques",
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "IFF MA 21",
+    "libelle": "Avoir suivi la formation IFF MA 21"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 22",
+    "libelle": "Avoir suivi la formation IFF MA 22"
+   }
+  ]
+ },
+ "IFF MA 27": {
+  "duree": 4.5,
+  "public": "Techniciens de maintenance frein",
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 12,
+    "libelle": "12 mois d’expérience minimum dans le domaine de la maintenance du matériel"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 21",
+    "libelle": "Avoir suivi la formation IFF MA 21"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 22",
+    "libelle": "Avoir suivi la formation IFF MA 22"
+   }
+  ]
+ }
+}

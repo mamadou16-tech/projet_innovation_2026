@@ -1,0 +1,1636 @@
+[
+ {
+  "code": "IFF MA 01",
+  "intitule": "ORTB : Technologie de base des organes de roulements",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (Essieux)",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "diplome",
+    "niveau": 2,
+    "filieres": [],
+    "libelle": "Diplôme de technologie mécanique ou équivalent"
+   },
+   {
+    "type": "experience",
+    "mois": 6,
+    "libelle": "6 mois d’expérience minimum dans le domaine de la maintenance du matériel"
+   },
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 03",
+  "intitule": "OREEMV : Expertise des essieux des matériels moteurs et voyageurs sous véhicules",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (Essieux)",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 6,
+    "libelle": "6 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 06",
+  "intitule": "OREMR : Optimisation du reprofilage des essieux",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (Essieux)",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 6,
+    "libelle": "6 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 07",
+  "intitule": "OREG : Epertise de la graisse 2760B , ORER : Expertise des roulements",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (Essieux)",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 6,
+    "libelle": "6 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 08",
+  "intitule": "OREE: expertise des essieux déposés",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (Essieux)",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 10",
+  "intitule": "Calage à froid sur portée cylindrique",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (Essieux)",
+  "public": "TEN",
+  "duree": 3.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 24,
+    "libelle": "24 mois d’expérience minimum dans l’activité"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 13",
+  "intitule": "Session Initiation Technique Matériel (SITM)",
+  "domaine": "Matériel",
+  "sousDomaine": "Catalogue IFF",
+  "public": "TEN",
+  "duree": 9.5,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation autre que celle liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "IFF MA 21",
+  "intitule": "Initiation au système frein",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance frein",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum dans le domaine de la maintenance du matériel"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 22",
+  "intitule": "Description des systèmes de freinage communs à tous les matériels",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance frein",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum dans le domaine de la maintenance du matériel"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 21",
+    "libelle": "Avoir suivi la formation IFF MA 21"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 23",
+  "intitule": "EFM :Initiation au freinage électrique",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance frein",
+  "public": "TEN",
+  "duree": 9,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "IFF MA 21",
+    "libelle": "Avoir suivi la formation IFF MA 21"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 22",
+    "libelle": "Avoir suivi la formation IFF MA 22"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 24",
+  "intitule": "FLD : Systeme de freinage spécifique aux locomotives diesels",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance frein",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "IFF MA 21",
+    "libelle": "Avoir suivi la formation IFF MA 21"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 22",
+    "libelle": "Avoir suivi la formation IFF MA 22"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 25",
+  "intitule": "FLE : Systeme de freinage spécifique aux locomotives électriques",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance frein",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "IFF MA 21",
+    "libelle": "Avoir suivi la formation IFF MA 21"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 22",
+    "libelle": "Avoir suivi la formation IFF MA 22"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 26",
+  "intitule": "FA : Systeme de freinage spécifique aux automoteurs",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance frein",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "externe",
+    "libelle": "Prérequis définis dans le catalogue IFF (à vérifier)"
+   }
+  ]
+ },
+ {
+  "code": "IFF MA 27",
+  "intitule": "FMF: système de freinage specifique aux materiel fret",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance frein",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 12,
+    "libelle": "12 mois d’expérience minimum dans le domaine de la maintenance du matériel"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 21",
+    "libelle": "Avoir suivi la formation IFF MA 21"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 22",
+    "libelle": "Avoir suivi la formation IFF MA 22"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 30.5",
+  "intitule": "Assemblage bouloné (ASBOUL 1)",
+  "domaine": "Matériel",
+  "sousDomaine": "Catalogue IFF",
+  "public": "TEN",
+  "duree": 2,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation autre que celle liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "IFF MA 30.7",
+  "intitule": "DSC (Dénudage, sertissage et câblage) + BT (Mesures Basse tension)",
+  "domaine": "Matériel",
+  "sousDomaine": "Catalogue IFF",
+  "public": "TEN",
+  "duree": 5,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation autre que celle liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "IFF MA 30.8",
+  "intitule": "Formation Risque Electrique Ferroviaire",
+  "domaine": "Matériel",
+  "sousDomaine": "Catalogue IFF",
+  "public": "TEN",
+  "duree": 2,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation autre que celle liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "IFF MA 40",
+  "intitule": "Génériques du depannage (MAGENDEP)",
+  "domaine": "Matériel",
+  "sousDomaine": "Catalogue IFF",
+  "public": "TEN",
+  "duree": 9,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation autre que celle liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "IFF MA 29",
+  "intitule": "Module électronique de puissance, technologie et maintenance (IGBT, Modules ONIX, Onduleurs ,Hacheurs)",
+  "domaine": "Matériel",
+  "sousDomaine": "Catalogue IFF",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation autre que celle liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "IFF TV 19",
+  "intitule": "Enjeux et outils de l’Excellence opérationnelle",
+  "domaine": "Matériel",
+  "sousDomaine": "Catalogue IFF",
+  "public": "TEN",
+  "duree": 5,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation autre que celle liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "IFF TV 12",
+  "intitule": "Management de la sécurité ferroviaire",
+  "domaine": "Sécurité",
+  "sousDomaine": "Catalogue IFF",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "IFF TV 13",
+  "intitule": "Management de la sécurité au sein d'un établissement ONCF",
+  "domaine": "Sécurité",
+  "sousDomaine": "Catalogue IFF",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "IFF TV 13 BIS",
+  "intitule": "IFF TV 13bis Facteurs organisationnels et humains (FOH)",
+  "domaine": "Sécurité",
+  "sousDomaine": "Catalogue IFF",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "IFF"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "MA.MTH.01",
+  "intitule": "Technologie des MDZ",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Thermique",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum en maintenance du matériel"
+   }
+  ]
+ },
+ {
+  "code": "MA.MTH.02",
+  "intitule": "Maintenance Niveaux 1- 2 et 3 des MDZ",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Thermique",
+  "public": "TEN",
+  "duree": 4,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "MA.MTH.01",
+    "libelle": "Avoir suivi la formation MA.MTH.01"
+   }
+  ]
+ },
+ {
+  "code": "MA.MTH.03",
+  "intitule": "Diagnostic et panne des MDZ",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Thermique",
+  "public": "TEN",
+  "duree": 4,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "MA.MTH.02",
+    "libelle": "Avoir suivi la formation MA.MTH.02"
+   }
+  ]
+ },
+ {
+  "code": "MA.MMEC.01",
+  "intitule": "Technologie sur Bogies, suspension organes Traction et organes de choc",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Mecanique",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum en maintenance du matériel"
+   }
+  ]
+ },
+ {
+  "code": "MA.MMEC.02",
+  "intitule": "Maintenance Mécanique Niv 1- 2 MM",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Mecanique",
+  "public": "TEN",
+  "duree": 4,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "MA.MMEC.01",
+    "libelle": "Avoir suivi la formation MA.MMEC.01"
+   }
+  ]
+ },
+ {
+  "code": "MA.MMEC.03",
+  "intitule": "Maintenance Mécanique Niv 1-2 MR",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Mecanique",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "MA.MMEC.01",
+    "libelle": "Avoir suivi la formation MA.MMEC.01"
+   }
+  ]
+ },
+ {
+  "code": "MA.MMEC.04",
+  "intitule": "Maintenance Mécanique Niv 3 MR",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Mecanique",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "MA.MMEC.03",
+    "libelle": "Avoir suivi la formation MA.MMEC.03"
+   }
+  ]
+ },
+ {
+  "code": "MA.MELEC.01",
+  "intitule": "Technologie  Electricité Générale",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "habilitation",
+    "libelle": "Habilitation en cours de validité"
+   },
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum en maintenance du matériel"
+   }
+  ]
+ },
+ {
+  "code": "MA.MELEC.02",
+  "intitule": "Technologie Groupes Tournants",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "habilitation",
+    "libelle": "Habilitation en cours de validité"
+   },
+   {
+    "type": "formation",
+    "code": "MA.MELEC.01",
+    "libelle": "Avoir suivi la formation MA.MELEC.01"
+   }
+  ]
+ },
+ {
+  "code": "MA.MELEC.07",
+  "intitule": "Maintenance Niveaux 1-2 Attelage Automatique Rames Automotrices. - Maintenance Niveaux 3  Attelage Automatique Rames Automotrices.",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "habilitation",
+    "libelle": "Habilitation en cours de validité"
+   },
+   {
+    "type": "formation",
+    "code": "MA.MELEC.01",
+    "libelle": "Avoir suivi la formation MA.MELEC.01"
+   }
+  ]
+ },
+ {
+  "code": "MA.MELEC.08",
+  "intitule": "Maintenance Appareillage Niv 1- 2 et 3 Lecture Schémas des Locos  GM",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "habilitation",
+    "libelle": "Habilitation en cours de validité"
+   },
+   {
+    "type": "formation",
+    "code": "MA.MELEC.01",
+    "libelle": "Avoir suivi la formation MA.MELEC.01"
+   }
+  ]
+ },
+ {
+  "code": "MA.MELEC.09",
+  "intitule": "Maintenance Appareillage Niv 1-2 et Lecture Schémas du Matériel des Locos ALSTOM",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "MA.MELEC.02",
+    "libelle": "Avoir suivi la formation MA.MELEC.02"
+   }
+  ]
+ },
+ {
+  "code": "MA.MELEC.11",
+  "intitule": "Maintenance Niv 1-2 Appareillage et Lecture Schémas des Locos HITACHI",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "MA.MELEC.02",
+    "libelle": "Avoir suivi la formation MA.MELEC.02"
+   }
+  ]
+ },
+ {
+  "code": "MA.MELEC.12",
+  "intitule": "Maintenance Appareillage Niv 3.et Lecture Schémas des Locos HITACHI",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "habilitation",
+    "libelle": "Habilitation en cours de validité"
+   },
+   {
+    "type": "formation",
+    "code": "MA.MELEC.11",
+    "libelle": "Avoir suivi la formation MA.MELEC.11"
+   }
+  ]
+ },
+ {
+  "code": "MA.MELEC.13",
+  "intitule": "Maintenance Appareillage Niv 1-2 et Lecture Schémas des Voitures et FG",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "habilitation",
+    "libelle": "Habilitation en cours de validité"
+   },
+   {
+    "type": "formation",
+    "code": "MA.MELEC.01",
+    "libelle": "Avoir suivi la formation MA.MELEC.01"
+   }
+  ]
+ },
+ {
+  "code": "MA.MELEC.14",
+  "intitule": "Maintenance Appareillage Niv 3 et Lecture Schémas des Voitures et FG",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "habilitation",
+    "libelle": "Habilitation en cours de validité"
+   },
+   {
+    "type": "formation",
+    "code": "MA.MELEC.13",
+    "libelle": "Avoir suivi la formation MA.MELEC.13"
+   }
+  ]
+ },
+ {
+  "code": "MA.INTEG.01",
+  "intitule": "Formation d'intégration à la fonction de Technicien de Maintenance Matériel",
+  "domaine": "Matériel",
+  "sousDomaine": "Technologies Ferroviaires",
+  "public": "TEN",
+  "duree": 32,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (1er Emploi)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "diplome",
+    "niveau": 2,
+    "filieres": [
+     "Génie mécanique",
+     "Génie industriel",
+     "Génie électrique",
+     "Systèmes automatisés"
+    ],
+    "libelle": "Bac + 2 en génie mécanique, génie industriel, génie électrique ou systèmes automatisés"
+   }
+  ]
+ },
+ {
+  "code": "MA.INTEG.03",
+  "intitule": "Formation d'intégration des nouvelles recrues Cadres & Encadrants",
+  "domaine": "Matériel",
+  "sousDomaine": "Capital Humain",
+  "public": "Cadres",
+  "duree": 4,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation autre que celle liée à la sécurité",
+  "objectifForm": "Prise de poste (1er Emploi)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": [
+   {
+    "type": "diplome",
+    "niveau": 3,
+    "filieres": [],
+    "libelle": "Bac + 3 et plus selon le poste de travail"
+   }
+  ]
+ },
+ {
+  "code": "HC-42",
+  "intitule": "formation GMAO OSED",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 1,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation autre que celle liée à la sécurité",
+  "objectifForm": "Prise de poste (1er Emploi)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "RAB"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "MA.MCONF.01",
+  "intitule": "Principe technologie froid et clim cas général",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Confort: CLIMATISATION",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "CAS"
+  ],
+  "prerequis": [
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum en maintenance du matériel"
+   }
+  ]
+ },
+ {
+  "code": "MA.MCONF.02",
+  "intitule": "Technologie et Principe fonctionnement  clim matériel ferroviaire ONCF (ZM - Z2M & Voitures)",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Confort: CLIMATISATION",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "CAS"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "MA.MCONF.01",
+    "libelle": "Avoir suivi la formation MA.MCONF.01"
+   }
+  ]
+ },
+ {
+  "code": "MA.MCONF.03",
+  "intitule": "Diagnostic, analyse pannes frigorifiques, électriques, électroniques, Soft et télémaintenance matériel feroviaire  ONCF (ZM - Z2M & Voitures)",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Confort: CLIMATISATION",
+  "public": "TEN",
+  "duree": 4,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "CAS"
+  ],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "MA.MCONF.02",
+    "libelle": "Avoir suivi la formation MA.MCONF.02"
+   }
+  ]
+ },
+ {
+  "code": "MA.MEEP.01",
+  "intitule": "Technologie Electronique Embarqué",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "CAS"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "MA.MEEP.02",
+  "intitule": "Technologie Electronique de Puissance",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "CAS"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "MA.MEEP.03",
+  "intitule": "Maintenance Electronique Embarqué",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "CAS"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "MA.MEEP.04",
+  "intitule": "Maintenance Electronique de Puissance",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "CAS"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "MA.VM. 01",
+  "intitule": "formation continue des visiteurs+TMD",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 4,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Maintien des compétences",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "CAS"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "MA.INTEG.02",
+  "intitule": "Formation à la fonction de Visiteur Matériel",
+  "domaine": "Matériel",
+  "sousDomaine": "Visite de Matériel",
+  "public": "TEN",
+  "duree": 39,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (1er Emploi)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "CAS"
+  ],
+  "prerequis": [
+   {
+    "type": "diplome",
+    "niveau": 2,
+    "filieres": [
+     "Génie mécanique",
+     "Génie industriel",
+     "Génie électrique",
+     "Systèmes automatisés"
+    ],
+    "libelle": "Bac + 2 en génie mécanique, génie industriel, génie électrique ou systèmes automatisés"
+   },
+   {
+    "type": "poste",
+    "libelle": "Occuper un poste de technicien en maintenance matériel"
+   }
+  ]
+ },
+ {
+  "code": "MA.INTEG.02 bis",
+  "intitule": "Formation d'intégration VISITEUR MATERIEL ASM",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 17,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (1er Emploi)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "CAS"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "HC-53",
+  "intitule": "Formation Gestes, postures et manutention",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 1,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "EXT"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "HC-54",
+  "intitule": "habilitation électrique : Formation des formateurs",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 8,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Maintien des compétences",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "EXT"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "HC-55",
+  "intitule": "habilitation électrique : Formation sur tous symboles",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 2,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Maintien des compétences",
+  "nature": "Habilitation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "EXT"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "HC-56",
+  "intitule": "Formation Soudeurs Polyvalents",
+  "domaine": "Matériel",
+  "sousDomaine": "",
+  "public": "TEN",
+  "duree": 31,
+  "capacite": 12,
+  "animation": "Externe",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "Prise de poste (Liée à la fonction)",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [
+   "EXT"
+  ],
+  "prerequis": []
+ },
+ {
+  "code": "MA.MELEC.03",
+  "intitule": "Technologie Pantographe",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [],
+  "prerequis": [
+   {
+    "type": "habilitation",
+    "libelle": "Habilitation en cours de validité"
+   },
+   {
+    "type": "formation",
+    "code": "MA.MELEC.01",
+    "libelle": "Avoir suivi la formation MA.MELEC.01"
+   }
+  ]
+ },
+ {
+  "code": "MA.MELEC.10",
+  "intitule": "Maintenance Appareillage Niv 3 et Lecture Schémas du Matériel des Locos ALSTOM",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance Electricité",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [],
+  "prerequis": [
+   {
+    "type": "habilitation",
+    "libelle": "Habilitation en cours de validité"
+   },
+   {
+    "type": "formation",
+    "code": "MA.MELEC.09",
+    "libelle": "Avoir suivi la formation MA.MELEC.09"
+   }
+  ]
+ },
+ {
+  "code": "MA.MFR.01",
+  "intitule": "Maintenance Niv 3 GPTA",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance frein",
+  "public": "TEN",
+  "duree": 3,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "IFF MA 22",
+    "libelle": "Avoir suivi la formation IFF MA 22"
+   }
+  ]
+ },
+ {
+  "code": "MA.MFR.02",
+  "intitule": "Maintenance frein Niv 3 révision et organes de frein",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance frein",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [],
+  "prerequis": [
+   {
+    "type": "formation",
+    "code": "IFF MA 22",
+    "libelle": "Avoir suivi la formation IFF MA 22"
+   }
+  ]
+ },
+ {
+  "code": "IFF MA 14",
+  "intitule": "Ultrasons - Applications aux essieux",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (CND)",
+  "public": "TEN",
+  "duree": 15,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [],
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 15",
+  "intitule": "MTe1 : Examen par magnétoscopie des essieux Niveau 1",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (CND)",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [],
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 16",
+  "intitule": "PTos1 : Examen par ressuage des organes et structures Niveau 1",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (CND)",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [],
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum dans l’activité organes de roulement"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 01",
+    "libelle": "Avoir suivi la formation IFF MA 01"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 17",
+  "intitule": "PTos2 :Examen par ressuage des organes et structures Niveau 2",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (CND)",
+  "public": "TEN",
+  "duree": 4.5,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [],
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 12,
+    "libelle": "12 mois d’expérience minimum comme opérateur ressuage"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 16",
+    "libelle": "Avoir suivi la formation IFF MA 16"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 18",
+  "intitule": "UTe2 : Examen par ultrasons des organes et structures Niveau 2",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (CND)",
+  "public": "TEN",
+  "duree": 15,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [],
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 3,
+    "libelle": "3 mois d’expérience minimum en contrôle par ultrasons"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 14",
+    "libelle": "Avoir suivi la formation IFF MA 14"
+   }
+  ],
+  "sourceIff": true
+ },
+ {
+  "code": "IFF MA 19",
+  "intitule": "MT2 - partie théorique : Formation à la magnétoscopie niveau 2 Partie 1",
+  "domaine": "Matériel",
+  "sousDomaine": "Maintenance OR (CND)",
+  "public": "TEN",
+  "duree": 9,
+  "capacite": 12,
+  "animation": "Interne",
+  "groupe": "Formation liée à la sécurité",
+  "objectifForm": "",
+  "nature": "Professionnalisation",
+  "mode": "Formation en présentiel",
+  "lieux": [],
+  "prerequis": [
+   {
+    "type": "aptitude",
+    "libelle": "Acuité visuelle vérifiée"
+   },
+   {
+    "type": "experience",
+    "mois": 12,
+    "libelle": "12 mois d’expérience minimum comme opérateur magnétoscopie"
+   },
+   {
+    "type": "formation",
+    "code": "IFF MA 15",
+    "libelle": "Avoir suivi la formation IFF MA 15"
+   }
+  ],
+  "sourceIff": true
+ }
+]
