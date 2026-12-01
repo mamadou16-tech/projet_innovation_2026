@@ -6,11 +6,13 @@
 window.PF = window.PF || {};
 PF.BRAND = {
   nom: 'ONCF | IFF',
+  nomCourt: 'IFF', // affiché à côté du logo ONCF quand un logo est présent
   sousTitre: 'Plateforme de pilotage du plan de formation',
-  logos: [] // exemple : ['img/logo-oncf.png', 'img/logo-iff.png']
+  logos: ['img/logo-oncf.png'] // logos affichés à la place des trois traits
 };
 PF.MEDIAS = {
-  video: '', // exemple : 'img/hero/train.mp4' (remplace les photos)
+  video: 'img/hero/train.mp4', // page de connexion : vidéo de 10 s en boucle
+  fixe: 'img/hero/train.jpg', // bandeaux des pages intérieures : image fixe (comme le site de l'IFF)
   photos: ['img/hero/photo-1.jpg', 'img/hero/photo-2.jpg', 'img/hero/photo-3.jpg', 'img/hero/photo-4.jpg'],
   intervalle: 7000, // durée d'affichage de chaque photo, en millisecondes
   credits: '' // exemple : 'Wikimedia Commons (CC BY-SA), ONCF' : s'affiche en pied de page

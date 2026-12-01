@@ -196,14 +196,15 @@
   };
   const marque = (clair) => {
     const logos = (state.medias && state.medias.logos) || [];
-    return `<div class="brand${clair ? ' light' : ''}">${logos.map((l) => `<img class="brand-logo" src="${esc(l)}" alt="">`).join('')}${logos.length ? '' : '<div class="mark" aria-hidden="true"><span></span><span></span><span></span></div>'}<div><strong>${esc(PF.BRAND.nom)}</strong><small>${esc(PF.BRAND.sousTitre)}</small></div></div>`;
+    return `<div class="brand${clair ? ' light' : ''}${logos.length ? ' has-logo' : ''}">${logos.map((l) => `<img class="brand-logo" src="${esc(l)}" alt="ONCF">`).join('')}${logos.length ? '' : '<div class="mark" aria-hidden="true"><span></span><span></span><span></span></div>'}<div>${logos.length ? '' : `<strong>${esc(PF.BRAND.nom)}</strong>`}<small>${esc(PF.BRAND.sousTitre)}</small></div></div>`;
   };
   let heroIdx = 0;
-  const medias = () => { const m = state.medias; return !!(m && (m.video || m.photos.length)); };
-  const heroLayer = () => {
+  const medias = () => { const m = state.medias; return !!(m && (m.video || m.fixe || m.photos.length)); };
+  const heroLayer = (bandeau) => {
     if (!medias()) return '';
     const m = state.medias;
-    return `<div class="hero-layer" aria-hidden="true">${m.video ? `<video class="hero-media" src="${esc(PF.MEDIAS.video)}" autoplay muted loop playsinline></video>` : `<div class="hero-slides">${m.photos.map((p, i) => `<img src="${esc(p)}" alt=""${i === heroIdx % m.photos.length ? ' class="is-on"' : ''}>`).join('')}</div>`}</div>`;
+    if (bandeau && m.fixe && !m.video) return `<div class="hero-layer" aria-hidden="true"><img class="hero-still" src="${esc(PF.MEDIAS.fixe)}" alt=""></div>`;
+    return `<div class="hero-layer" aria-hidden="true">${m.video ? `<video class="hero-media" src="${esc(PF.MEDIAS.video)}"${m.fixe ? ` poster="${esc(PF.MEDIAS.fixe)}"` : ''} autoplay muted loop playsinline></video>` : `<div class="hero-slides">${m.photos.map((p, i) => `<img src="${esc(p)}" alt=""${i === heroIdx % m.photos.length ? ' class="is-on"' : ''}>`).join('')}</div>`}</div>`;
   };
   function viewMdpForce() {
     return `<div class="portal"><div class="portal-top"></div><div class="portal-in">
@@ -320,7 +321,7 @@
         </div>
       </div></header>
       <nav class="menubar" aria-label="Navigation principale"><div class="menubar-in">${navBtns('nav-i')}</div></nav>
-      <div class="titleband${medias() ? ' has-media' : ''}">${heroLayer()}<div class="titleband-in">
+      <div class="titleband${medias() ? ' has-media' : ''}${state.medias && state.medias.fixe ? ' has-still' : ''}">${heroLayer(true)}<div class="titleband-in">
         <div><h1>${title}</h1><div class="crumbs">Accueil » ${ROLE_LABEL[u.role]} » ${title}</div></div>
         ${medias() ? '' : trainSvg()}
       </div></div>
@@ -1944,7 +1945,7 @@ F-SEC-04;Signalisation et postes d'aiguillage;Sécurité;Agents de circulation;3
   const existe = (src) => fetch(src, { method: 'HEAD' }).then((r) => r.ok).catch(() => false);
   async function chargerMedias() {
     const M = PF.MEDIAS || {}; const garder = async (l) => { const r = await Promise.all((l || []).map(existe)); return (l || []).filter((_, i) => r[i]); };
-    state.medias = { photos: M.video ? [] : await garder(M.photos), video: M.video ? await existe(M.video) : false, logos: await garder(PF.BRAND.logos) };
+    state.medias = { photos: M.video ? [] : await garder(M.photos), video: M.video ? await existe(M.video) : false, logos: await garder(PF.BRAND.logos), fixe: M.fixe && await existe(M.fixe) ? M.fixe : '' };
     if (!state.medias.video && (M.video || false)) state.medias.photos = await garder(M.photos);
   }
   let minuteur = null;

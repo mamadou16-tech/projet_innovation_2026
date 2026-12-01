@@ -11,8 +11,10 @@ if (prod) app.set('trust proxy', 1);
 app.use(helmet({
   contentSecurityPolicy: { directives: {
     defaultSrc: ["'self'"], scriptSrc: ["'self'"], styleSrc: ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
-    fontSrc: ["'self'", 'https://fonts.gstatic.com'], imgSrc: ["'self'", 'data:'], connectSrc: ["'self'"], objectSrc: ["'none'"], frameAncestors: ["'self'"], frameSrc: ["'self'"]
-  } }
+    fontSrc: ["'self'", 'https://fonts.gstatic.com'], imgSrc: ["'self'", 'data:'], connectSrc: ["'self'"], objectSrc: ["'none'"], frameAncestors: ["'self'"], frameSrc: ["'self'"],
+    upgradeInsecureRequests: process.env.HTTPS === '1' ? [] : null // en http (test sur le réseau local), ne pas forcer https
+  } },
+  hsts: process.env.HTTPS === '1'
 }));
 app.use(express.json({ limit: '1mb' }));
 app.use(cookieParser());
@@ -49,7 +51,11 @@ if (require.main === module) {
   try { require('./db').prepare('SELECT statut, doit_changer_mdp, specialites FROM users LIMIT 1').get(); } catch (e) {
     console.error('Base de données obsolète (créée par une ancienne version du projet).\nRelancez « npm run seed » (démonstration) ou « npm run seed:prod -- --oui » (base propre), puis « npm start ».'); process.exit(1);
   }
-  app.listen(port, () => console.log(`PilotForm : http://localhost:${port}`));
+  app.listen(port, '0.0.0.0', () => {
+    console.log(`PilotForm : http://localhost:${port}`);
+    const ips = Object.values(require('os').networkInterfaces()).flat().filter((i) => i && i.family === 'IPv4' && !i.internal).map((i) => i.address);
+    if (ips.length) console.log('Depuis un téléphone (même Wi-Fi) :', ips.map((a) => `http://${a}:${port}`).join('  ou  '));
+  });
   const F = require('./services/feries'); F.charger();
   const sync = () => F.synchroniser().then((r) => console.log('Jours fériés :', r.message || `${r.ajoutes} nouveau(x) (${r.source})`)).catch((e) => console.warn('Synchronisation des jours fériés impossible :', e.message));
   sync(); setInterval(sync, 24 * 3600 * 1000); // une fois par jour
